@@ -1,0 +1,16 @@
+[Unit]
+Description=Conduit Dev Bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/conduit-dev-bridge serve --config %h/.config/conduit-dev-bridge/config.json
+Restart=always
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=default.target

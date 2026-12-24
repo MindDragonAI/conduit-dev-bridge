@@ -1,0 +1,18 @@
+{
+  "listen": ["127.0.0.1:8765"],
+  "state_dir": "~/.local/share/conduit-dev-bridge",
+  "api_key_file": "~/.config/conduit-dev-bridge/api_key",
+  "reply_token_file": "~/.config/conduit-dev-bridge/reply_token",
+  "bots": {
+    "dev": {
+      "display_name": "Dev",
+      "handles": ["dev"],
+      "webhook_url": "",
+      "webhook_secret_file": "~/.config/conduit-dev-bridge/dev.webhook_secret",
+      "timeout_direct_s": 180,
+      "timeout_group_s": 540,
+      "history_messages": 30
+    }
+  },
+  "keepalive_s": 10
+}

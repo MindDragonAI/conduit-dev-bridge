@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.codex-*
+*.sqlite3*
+api_key
+reply_token
+*.reply_token
+*.webhook_secret
+/config.json
+.review-*
+*.bundle
